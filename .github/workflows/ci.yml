@@ -47,7 +47,7 @@ jobs:
           echo "All Go files are properly formatted."
 
       - name: Run Golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
 
       - name: Run nilaway
         run: ./scripts/lint.sh
